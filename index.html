@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>研究生招生-哈尔滨工程大学计算机科学与技术学院</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: "Microsoft YaHei", Arial, sans-serif; background-color: #f4f4f4; color: #333; line-height: 1.6; }
+        a { text-decoration: none; color: #333; transition: color 0.3s; }
+        ul { list-style: none; }
+
+        /* --- 复合型头部 --- */
+        .header-wrapper { background: linear-gradient(to right, #419bf9 0%, #2f83e8 100%); width: 100%; position: relative; }
+        .header-top { width: 1200px; margin: 0 auto; height: 110px; display: flex; justify-content: space-between; align-items: center; }
+        .logo-link img { max-height: 65px; width: auto; vertical-align: middle; }
+        .header-right { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+        .quick-links { display: flex; gap: 15px; }
+        .quick-links a { color: #fff; font-size: 14px; text-decoration: none; transition: opacity 0.3s; }
+        .quick-links a:hover { opacity: 0.8; }
+        .search-box { display: flex; align-items: center; height: 32px; }
+        .search-box input { height: 100%; width: 220px; padding: 0 12px; border: none; outline: none; background-color: rgba(255, 255, 255, 0.25); color: #fff; font-size: 13px; }
+        .search-box input::placeholder { color: #e0e0e0; }
+        .search-box button { height: 100%; width: 40px; border: none; background-color: #003a70; color: #fff; cursor: pointer; display: flex; justify-content: center; align-items: center; transition: background-color 0.3s; }
+        .search-box button:hover { background-color: #002244; }
+        .main-nav { background-color: #1e87f0; width: 100%; border-top: 1px solid rgba(255,255,255,0.1); }
+        .main-nav-content { width: 1200px; margin: 0 auto; display: flex; justify-content: center; align-items: center; height: 50px; gap: 35px; }
+        .main-nav-content a { color: #fff; font-size: 15px; font-weight: normal; }
+        .main-nav-content a:hover, .main-nav-content a.active { font-weight: bold; text-shadow: 0 0 5px rgba(255,255,255,0.5); }
+
+        /* --- 主体内容区 --- */
+        .main-wrapper { background-color: #f4f4f4; padding: 20px 0 40px; min-height: 500px; }
+        .container { width: 1200px; margin: 0 auto; display: flex; gap: 20px; }
+        .sidebar { width: 280px; flex-shrink: 0; }
+        .sidebar-box { background: #fff; padding: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.05); }
+        .sidebar h3 { font-size: 20px; color: #1e87f0; border-bottom: 2px solid #1e87f0; padding-bottom: 15px; margin-bottom: 20px; font-weight: bold; }
+        .sidebar ul li { border-bottom: 1px dashed #eee; }
+        .sidebar ul li a { display: block; padding: 15px 10px; font-size: 16px; color: #555; transition: all 0.3s; }
+        .sidebar ul li a:hover, .sidebar ul li.active a { background-color: #f0f7ff; color: #1e87f0; padding-left: 20px; font-weight: bold; }
+        .main-content { flex: 1; background: #fff; padding: 25px; box-shadow: 0 0 10px rgba(0,0,0,0.05); }
+        .breadcrumb { font-size: 14px; color: #777; margin-bottom: 25px; border-bottom: 1px solid #eee; padding-bottom: 15px; }
+        .breadcrumb a { color: #777; }
+        .breadcrumb strong { color: #333; font-weight: normal; }
+        .list-box ul li { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; border-bottom: 1px solid #f0f0f0; }
+        .list-box ul li:last-child { border-bottom: none; }
+        .list-box ul li.highlight a { font-weight: bold; color: #d32f2f; }
+        .list-box ul li a { font-size: 16px; width: 80%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; }
+        .list-box ul li a::before { content: "●"; color: #1e87f0; margin-right: 12px; font-size: 10px; }
+        .list-box ul li span { font-size: 14px; color: #999; }
+        .pagination { margin-top: 40px; text-align: center; }
+        .pagination a, .pagination span { display: inline-block; padding: 8px 16px; border: 1px solid #ddd; margin: 0 3px; color: #666; font-size: 14px; transition: all 0.3s; }
+        .pagination a:hover { background-color: #f5f5f5; border-color: #ccc; }
+        .pagination span.active { background-color: #1e87f0; color: #fff; border-color: #1e87f0; font-weight: bold; cursor: default; }
+
+        /* --- 重构的深灰纯文本页脚 --- */
+        .footer { 
+            background-color: #555555; 
+            color: #ffffff; 
+            text-align: center; 
+            padding: 35px 0; 
+            font-size: 14px; 
+            line-height: 2; 
+        }
+        .footer p { margin: 0; }
+    </style>
+</head>
+<body>
+    <div class="header-wrapper">
+        <div class="header-top">
+            <a href="list.html" class="logo-link">
+                <img src="logo.png" alt="哈尔滨工程大学计算机科学与技术学院Logo">
+            </a>
+            <div class="header-right">
+                <div class="quick-links">
+                    <a href="#">• 学校主页</a>
+                    <a href="#">• English</a>
+                </div>
+                <div class="search-box">
+                    <input type="text" placeholder="请输入关键字">
+                    <button>
+                        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="main-nav">
+            <div class="main-nav-content">
+                <a href="#">首页</a><a href="#">学院概况</a><a href="#">师资队伍</a><a href="#">教务教学</a>
+                <a href="#">科学研究</a><a href="#">学生工作</a><a href="#">党建工作</a><a href="list.html" class="active">招生就业</a>
+                <a href="#">校友工作</a><a href="#">下载中心</a><a href="#">人才引进</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-wrapper">
+        <div class="container">
+            <div class="sidebar">
+                <div class="sidebar-box">
+                    <h3>招生工作</h3>
+                    <ul>
+                        <li class="active"><a href="list.html">研究生招生</a></li>
+                        <li><a href="#">本科生招生</a></li>
+                        <li><a href="#">留学生招生</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="main-content">
+                <div class="breadcrumb">
+                    当前位置：<a href="#">首页</a> &gt; <a href="#">招生就业</a> &gt; <strong>研究生招生</strong>
+                </div>
+                <div class="list-box">
+                    <ul>
+                        <li class="highlight"><a href="detail.html" target="_blank">计算机学院2026年硕士招生复试名单公示</a><span>2026-03-15</span></li>
+                        <li><a href="#">2024年计算机科学与技术学院硕士研究生招生复试录取工作细则</a><span>2024-03-20</span></li>
+                        <li><a href="#">关于公布2024年硕士研究生招生考试一志愿复试名单的通知</a><span>2024-03-18</span></li>
+                    </ul>
+                </div>
+                <div class="pagination">
+                    <a href="#">首页</a><span class="active">1</span><a href="#">2</a><a href="#">尾页</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2021 哈尔滨工程大学计算机科学与技术学院 管理维护：计算机科学与技术学院 技术支持：信息化处</p>
+        <p>地址：哈尔滨市南岗区南通大街145号哈尔滨工程大学 邮编：150001 电话：0451- 82519610</p>
+    </div>
+</body>
+</html>
